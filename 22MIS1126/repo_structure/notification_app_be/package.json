@@ -1,0 +1,13 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "description": "Campus Notifications Microservice — Priority Inbox (Stage 6)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
